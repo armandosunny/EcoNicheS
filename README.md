@@ -585,6 +585,33 @@ Warren DL, Matzke NJ, Cardillo M, Baumgartner JB, Beaumont LJ, Turelli M, Glor R
 
 Zizka A, Silvestro D, Andermann T, Azevedo J, Duarte Ritter C, Edler D, Farooq H, Herdean A, Ariza M, Scharn R, Svanteson S, Wengstrom N, Zizka V, Antonelli A (2019). “CoordinateCleaner: standardized cleaning of occurrence records from biological collection databases.” Methods in Ecology and Evolution, -7. doi:10.1111/2041-210X.13152, R package version 3.0.1, https://github.com/ropensci/CoordinateCleaner.
 
+
+
+## 📚 Scientific Impact & Citing Publications
+
+Explore the scientific publications citing EcoNicheS and its contribution to ecological niche modeling, biodiversity conservation, landscape connectivity, and global change research.
+
+<!-- ECONICHES-CITATIONS-START -->
+
+Citation metrics and citing publications will be automatically updated using Crossref and OpenAlex.
+
+<!-- ECONICHES-CITATIONS-END -->
+
+### Citation Sources
+
+- [Original PeerJ Article](https://doi.org/10.7717/peerj.19136)
+- [Google Scholar Citations](https://scholar.google.com/scholar?cites=https%3A%2F%2Fpeerj.com%2Farticles%2F19136%2F)
+- [Scopus Citations](https://www.scopus.com/inward/citedby.url?partnerID=HzOxMe3b&scp=105001431616)
+
+
+
+
+
+
+
+
+
+
 # Problems installing packages
 
 <img width="1052" alt="Captura de pantalla 2024-09-22 a la(s) 2 04 04 p m" src="https://github.com/user-attachments/assets/f6ec6b8c-7f07-48c1-8970-b20614283a02">
