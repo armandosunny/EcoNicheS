@@ -593,7 +593,36 @@ Explore the scientific publications citing EcoNicheS and its contribution to eco
 
 <!-- ECONICHES-CITATIONS-START -->
 
-Citation metrics and citing publications will be automatically updated using Crossref and OpenAlex.
+### Citation Metrics
+
+| Crossref Citations | OpenAlex Citing Works | Publication Sources |
+| :---: | :---: | :---: |
+| **13** | **14** | **13** |
+
+**Last updated:** December 26, 2026
+
+### Publications Citing EcoNicheS
+
+Showing 14 publications indexed in OpenAlex.
+
+| Year | Publication | Journal / Source | Link |
+| :---: | --- | --- | :---: |
+| 2026 | Ensemble learning in ecological niche modeling of the Siderastrea (Cnidaria:Scleractinia) Atlantic complex: an information theory approach | Ecography | [View article](https://doi.org/10.1002/ecog.08616) |
+| 2026 | Projecting climate change impacts on Bambusa species richness in China | Forest Ecosystems | [View article](https://doi.org/10.1016/j.fecs.2026.100542) |
+| 2026 | Contrasting Climatic and Land-Use Scenarios Reveal Divergent Futures for the Mexican Narrow-Mouthed Toad, Amphibia, Microhylidae Hypopachus variolosus (Cope, 1866) | Conservation | [View article](https://doi.org/10.3390/conservation6020073) |
+| 2026 | Spatial and environmental niche differentiation facilitates sympatric macaques&#x27; coexistence in montane-canyon landscapes: Implications for conservation | Biological Conservation | [View article](https://doi.org/10.1016/j.biocon.2026.111905) |
+| 2026 | Modelación de la Favorabilidad Climática para Phytophthora spp. en Ecuador: Implicaciones para el Control Biológico en el Cultivo de Cacao | Terra Latinoamericana | [View article](https://doi.org/10.28940/terralatinoamericana.v44i.2438) |
+| 2026 | Anticipating Pest Expansion Under Climate Change: Ecological Risks of Scyphophorus acupunctatus to Agave Species in Mexico | Environmental Management | [View article](https://doi.org/10.1007/s00267-026-02480-7) |
+| 2026 | Mapping Risk Zones: niche overlap between Batrachochytrium dendrobatidis and endemic amphibians in Mexico’s Central-Southern Highlands | Nature Conservation | [View article](https://doi.org/10.3897/natureconservation.63.163964) |
+| 2026 | Snakebite epidemiology in the State of Mexico, Mexico 2003-2024 | Geospatial health | [View article](https://doi.org/10.4081/gh.2026.1468) |
+| 2026 | Climate-Driven Distribution of Edible Fungi in Central Mexico: Implications for Forest Sustainability | Sustainability | [View article](https://doi.org/10.3390/su18073571) |
+| 2026 | Climate change may favor the expansion of Adenium obesum in arid and semi-arid regions? | Acta Scientiarum. Biological Sciences | [View article](https://doi.org/10.4025/actascibiolsci.v48i1.77535) |
+| 2026 | Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt | Acta Oecologica | [View article](https://doi.org/10.1016/j.actao.2026.104157) |
+| 2025 | GIS-based ecological niche modeling enables precision deployment of bacterial biocontrol agents against rice bacterial blight | Journal of Plant Pathology | [View article](https://doi.org/10.1007/s42161-025-02074-y) |
+| 2025 | Assessment of the vulnerability of Spiny Lizards in Central Mexico under anthropogenic pressure: integrating habitat suitability, landscape connectivity, fragmentation and protected area coverage | Nature Conservation | [View article](https://doi.org/10.3897/natureconservation.59.159660) |
+| 2025 | A Moderate Decrease in Suitability Although an Increasingly Disconnected Landscape: Assessing Distribution and Functional Connectivity for the Central Chiapas Mud Turtle Kinosternon abaxillare | SSRN Electronic Journal | [View article](https://doi.org/10.2139/ssrn.5763591) |
+
+*Automatically updated using Crossref and OpenAlex. Citation counts may differ between databases.*
 
 <!-- ECONICHES-CITATIONS-END -->
 
