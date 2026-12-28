@@ -597,9 +597,9 @@ Explore the scientific publications citing EcoNicheS and its contribution to eco
 
 | Crossref Citations | OpenAlex Citing Works | Publication Sources |
 | :---: | :---: | :---: |
-| **13** | **14** | **13** |
+| **14** | **14** | **13** |
 
-**Last updated:** December 26, 2026
+**Last updated:** December 28, 2026
 
 ### Publications Citing EcoNicheS
 
@@ -608,6 +608,7 @@ Showing 14 publications indexed in OpenAlex.
 | Year | Publication | Journal / Source | Link |
 | :---: | --- | --- | :---: |
 | 2026 | Ensemble learning in ecological niche modeling of the Siderastrea (Cnidaria:Scleractinia) Atlantic complex: an information theory approach | Ecography | [View article](https://doi.org/10.1002/ecog.08616) |
+| 2026 | Climate suitability and potential connectivity for the Central Chiapas Mud Turtle (Kinosternon abaxillare) | Journal for Nature Conservation | [View article](https://doi.org/10.1016/j.jnc.2026.127527) |
 | 2026 | Projecting climate change impacts on Bambusa species richness in China | Forest Ecosystems | [View article](https://doi.org/10.1016/j.fecs.2026.100542) |
 | 2026 | Contrasting Climatic and Land-Use Scenarios Reveal Divergent Futures for the Mexican Narrow-Mouthed Toad, Amphibia, Microhylidae Hypopachus variolosus (Cope, 1866) | Conservation | [View article](https://doi.org/10.3390/conservation6020073) |
 | 2026 | Spatial and environmental niche differentiation facilitates sympatric macaques&#x27; coexistence in montane-canyon landscapes: Implications for conservation | Biological Conservation | [View article](https://doi.org/10.1016/j.biocon.2026.111905) |
@@ -620,7 +621,6 @@ Showing 14 publications indexed in OpenAlex.
 | 2026 | Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt | Acta Oecologica | [View article](https://doi.org/10.1016/j.actao.2026.104157) |
 | 2025 | GIS-based ecological niche modeling enables precision deployment of bacterial biocontrol agents against rice bacterial blight | Journal of Plant Pathology | [View article](https://doi.org/10.1007/s42161-025-02074-y) |
 | 2025 | Assessment of the vulnerability of Spiny Lizards in Central Mexico under anthropogenic pressure: integrating habitat suitability, landscape connectivity, fragmentation and protected area coverage | Nature Conservation | [View article](https://doi.org/10.3897/natureconservation.59.159660) |
-| 2025 | A Moderate Decrease in Suitability Although an Increasingly Disconnected Landscape: Assessing Distribution and Functional Connectivity for the Central Chiapas Mud Turtle Kinosternon abaxillare | SSRN Electronic Journal | [View article](https://doi.org/10.2139/ssrn.5763591) |
 
 *Automatically updated using Crossref and OpenAlex. Citation counts may differ between databases.*
 
